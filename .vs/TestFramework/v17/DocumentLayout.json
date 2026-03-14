@@ -1,0 +1,288 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\SP\\TestFramework_Lab2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A3333333-3333-3333-3333-333333333333}|TestProject\\TestProject.csproj|c:\\sp\\testframework_lab2\\testproject\\calculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3333333-3333-3333-3333-333333333333}|TestProject\\TestProject.csproj|solutionrelative:testproject\\calculatortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3333333-3333-3333-3333-333333333333}|TestProject\\TestProject.csproj|c:\\sp\\testframework_lab2\\testproject\\slowtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3333333-3333-3333-3333-333333333333}|TestProject\\TestProject.csproj|solutionrelative:testproject\\slowtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3333333-3333-3333-3333-333333333333}|TestProject\\TestProject.csproj|c:\\sp\\testframework_lab2\\testproject\\usertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3333333-3333-3333-3333-333333333333}|TestProject\\TestProject.csproj|solutionrelative:testproject\\usertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|TestRunner\\TestRunner.csproj|c:\\sp\\testframework_lab2\\testrunner\\runner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|TestRunner\\TestRunner.csproj|solutionrelative:testrunner\\runner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|TestRunner\\TestRunner.csproj|c:\\sp\\testframework_lab2\\testrunner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|TestRunner\\TestRunner.csproj|solutionrelative:testrunner\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|TestRunner\\TestRunner.csproj|c:\\sp\\testframework_lab2\\testrunner\\parallelrunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|TestRunner\\TestRunner.csproj|solutionrelative:testrunner\\parallelrunner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2222222-2222-2222-2222-222222222222}|TestedProject\\TestedProject.csproj|c:\\sp\\testframework_lab2\\testedproject\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2222222-2222-2222-2222-222222222222}|TestedProject\\TestedProject.csproj|solutionrelative:testedproject\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2222222-2222-2222-2222-222222222222}|TestedProject\\TestedProject.csproj|c:\\sp\\testframework_lab2\\testedproject\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2222222-2222-2222-2222-222222222222}|TestedProject\\TestedProject.csproj|solutionrelative:testedproject\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|TestLibrary\\TestLibrary.csproj|c:\\sp\\testframework_lab2\\testlibrary\\testrunnerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|TestLibrary\\TestLibrary.csproj|solutionrelative:testlibrary\\testrunnerconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|TestLibrary\\TestLibrary.csproj|c:\\sp\\testframework_lab2\\testlibrary\\exceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|TestLibrary\\TestLibrary.csproj|solutionrelative:testlibrary\\exceptions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|TestLibrary\\TestLibrary.csproj|c:\\sp\\testframework_lab2\\testlibrary\\assert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|TestLibrary\\TestLibrary.csproj|solutionrelative:testlibrary\\assert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|TestLibrary\\TestLibrary.csproj|c:\\sp\\testframework_lab2\\testlibrary\\attributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|TestLibrary\\TestLibrary.csproj|solutionrelative:testlibrary\\attributes.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|TestRunner\\TestRunner.csproj|c:\\sp\\testframework_lab2\\testrunner\\testrunner.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A4444444-4444-4444-4444-444444444444}|TestRunner\\TestRunner.csproj|solutionrelative:testrunner\\testrunner.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3333333-3333-3333-3333-333333333333}|TestProject\\TestProject.csproj|c:\\sp\\testframework_lab2\\testproject\\testproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A3333333-3333-3333-3333-333333333333}|TestProject\\TestProject.csproj|solutionrelative:testproject\\testproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|TestLibrary\\TestLibrary.csproj|c:\\sp\\testframework_lab2\\testlibrary\\testlibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A1111111-1111-1111-1111-111111111111}|TestLibrary\\TestLibrary.csproj|solutionrelative:testlibrary\\testlibrary.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2222222-2222-2222-2222-222222222222}|TestedProject\\TestedProject.csproj|c:\\sp\\testframework_lab2\\testedproject\\testedproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{A2222222-2222-2222-2222-222222222222}|TestedProject\\TestedProject.csproj|solutionrelative:testedproject\\testedproject.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestedProject\\User.cs",
+              "RelativeDocumentMoniker": "TestedProject\\User.cs",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestedProject\\User.cs",
+              "RelativeToolTip": "TestedProject\\User.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:09:27.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestedProject\\Calculator.cs",
+              "RelativeDocumentMoniker": "TestedProject\\Calculator.cs",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestedProject\\Calculator.cs",
+              "RelativeToolTip": "TestedProject\\Calculator.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:09:26.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TestRunnerConfig.cs",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestLibrary\\TestRunnerConfig.cs",
+              "RelativeDocumentMoniker": "TestLibrary\\TestRunnerConfig.cs",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestLibrary\\TestRunnerConfig.cs",
+              "RelativeToolTip": "TestLibrary\\TestRunnerConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:09:10.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CalculatorTests.cs",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestProject\\CalculatorTests.cs",
+              "RelativeDocumentMoniker": "TestProject\\CalculatorTests.cs",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestProject\\CalculatorTests.cs",
+              "RelativeToolTip": "TestProject\\CalculatorTests.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:07:57.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SlowTests.cs",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestProject\\SlowTests.cs",
+              "RelativeDocumentMoniker": "TestProject\\SlowTests.cs",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestProject\\SlowTests.cs",
+              "RelativeToolTip": "TestProject\\SlowTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:07:36.809Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UserTests.cs",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestProject\\UserTests.cs",
+              "RelativeDocumentMoniker": "TestProject\\UserTests.cs",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestProject\\UserTests.cs",
+              "RelativeToolTip": "TestProject\\UserTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T07:58:49.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ParallelRunner.cs",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestRunner\\ParallelRunner.cs",
+              "RelativeDocumentMoniker": "TestRunner\\ParallelRunner.cs",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestRunner\\ParallelRunner.cs",
+              "RelativeToolTip": "TestRunner\\ParallelRunner.cs",
+              "ViewState": "AgIAABMBAAAAAAAAAAAowOwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T07:58:39.947Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestRunner\\Program.cs",
+              "RelativeDocumentMoniker": "TestRunner\\Program.cs",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestRunner\\Program.cs",
+              "RelativeToolTip": "TestRunner\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T07:58:43.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Runner.cs",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestRunner\\Runner.cs",
+              "RelativeDocumentMoniker": "TestRunner\\Runner.cs",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestRunner\\Runner.cs",
+              "RelativeToolTip": "TestRunner\\Runner.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAnwFUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-28T12:22:25.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Exceptions.cs",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestLibrary\\Exceptions.cs",
+              "RelativeDocumentMoniker": "TestLibrary\\Exceptions.cs",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestLibrary\\Exceptions.cs",
+              "RelativeToolTip": "TestLibrary\\Exceptions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:09:10.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Assert.cs",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestLibrary\\Assert.cs",
+              "RelativeDocumentMoniker": "TestLibrary\\Assert.cs",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestLibrary\\Assert.cs",
+              "RelativeToolTip": "TestLibrary\\Assert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:08:01.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Attributes.cs",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestLibrary\\Attributes.cs",
+              "RelativeDocumentMoniker": "TestLibrary\\Attributes.cs",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestLibrary\\Attributes.cs",
+              "RelativeToolTip": "TestLibrary\\Attributes.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAIwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-14T08:08:01.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TestRunner.csproj",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestRunner\\TestRunner.csproj",
+              "RelativeDocumentMoniker": "TestRunner\\TestRunner.csproj",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestRunner\\TestRunner.csproj",
+              "RelativeToolTip": "TestRunner\\TestRunner.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-28T12:24:24.662Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TestProject.csproj",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestProject\\TestProject.csproj",
+              "RelativeDocumentMoniker": "TestProject\\TestProject.csproj",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestProject\\TestProject.csproj",
+              "RelativeToolTip": "TestProject\\TestProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-28T12:24:21.859Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TestLibrary.csproj",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestLibrary\\TestLibrary.csproj",
+              "RelativeDocumentMoniker": "TestLibrary\\TestLibrary.csproj",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestLibrary\\TestLibrary.csproj",
+              "RelativeToolTip": "TestLibrary\\TestLibrary.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-28T12:24:18.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TestedProject.csproj",
+              "DocumentMoniker": "C:\\SP\\TestFramework_Lab2\\TestedProject\\TestedProject.csproj",
+              "RelativeDocumentMoniker": "TestedProject\\TestedProject.csproj",
+              "ToolTip": "C:\\SP\\TestFramework_Lab2\\TestedProject\\TestedProject.csproj",
+              "RelativeToolTip": "TestedProject\\TestedProject.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-28T12:24:13.519Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+C:\SP\TestFramework_Lab2\TestedProject\bin\Debug\net6.0\TestedProject.deps.json
+C:\SP\TestFramework_Lab2\TestedProject\bin\Debug\net6.0\TestedProject.dll
+C:\SP\TestFramework_Lab2\TestedProject\bin\Debug\net6.0\TestedProject.pdb
+C:\SP\TestFramework_Lab2\TestedProject\obj\Debug\net6.0\TestedProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\SP\TestFramework_Lab2\TestedProject\obj\Debug\net6.0\TestedProject.AssemblyInfoInputs.cache
+C:\SP\TestFramework_Lab2\TestedProject\obj\Debug\net6.0\TestedProject.AssemblyInfo.cs
+C:\SP\TestFramework_Lab2\TestedProject\obj\Debug\net6.0\TestedProject.csproj.CoreCompileInputs.cache
+C:\SP\TestFramework_Lab2\TestedProject\obj\Debug\net6.0\TestedProject.dll
+C:\SP\TestFramework_Lab2\TestedProject\obj\Debug\net6.0\refint\TestedProject.dll
+C:\SP\TestFramework_Lab2\TestedProject\obj\Debug\net6.0\TestedProject.pdb
+C:\SP\TestFramework_Lab2\TestedProject\obj\Debug\net6.0\ref\TestedProject.dll

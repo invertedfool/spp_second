@@ -1,0 +1,5 @@
+C:\SP\TestFramework_Lab2\TestRunner\obj\Debug\net6.0\TestRunner.csproj.AssemblyReference.cache
+C:\SP\TestFramework_Lab2\TestRunner\obj\Debug\net6.0\TestRunner.GeneratedMSBuildEditorConfig.editorconfig
+C:\SP\TestFramework_Lab2\TestRunner\obj\Debug\net6.0\TestRunner.AssemblyInfoInputs.cache
+C:\SP\TestFramework_Lab2\TestRunner\obj\Debug\net6.0\TestRunner.AssemblyInfo.cs
+C:\SP\TestFramework_Lab2\TestRunner\obj\Debug\net6.0\TestRunner.csproj.CoreCompileInputs.cache

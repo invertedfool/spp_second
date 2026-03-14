@@ -1,0 +1,11 @@
+C:\SP\TestFramework_Lab2\TestLibrary\bin\Debug\net8.0\TestLibrary.deps.json
+C:\SP\TestFramework_Lab2\TestLibrary\bin\Debug\net8.0\TestLibrary.dll
+C:\SP\TestFramework_Lab2\TestLibrary\bin\Debug\net8.0\TestLibrary.pdb
+C:\SP\TestFramework_Lab2\TestLibrary\obj\Debug\net8.0\TestLibrary.GeneratedMSBuildEditorConfig.editorconfig
+C:\SP\TestFramework_Lab2\TestLibrary\obj\Debug\net8.0\TestLibrary.AssemblyInfoInputs.cache
+C:\SP\TestFramework_Lab2\TestLibrary\obj\Debug\net8.0\TestLibrary.AssemblyInfo.cs
+C:\SP\TestFramework_Lab2\TestLibrary\obj\Debug\net8.0\TestLibrary.csproj.CoreCompileInputs.cache
+C:\SP\TestFramework_Lab2\TestLibrary\obj\Debug\net8.0\TestLibrary.dll
+C:\SP\TestFramework_Lab2\TestLibrary\obj\Debug\net8.0\refint\TestLibrary.dll
+C:\SP\TestFramework_Lab2\TestLibrary\obj\Debug\net8.0\TestLibrary.pdb
+C:\SP\TestFramework_Lab2\TestLibrary\obj\Debug\net8.0\ref\TestLibrary.dll
